@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <style>text{font-family:'DM Sans','Segoe UI',Arial,sans-serif!important}</style>
+  <title id="title">Pratik Jadhav — Computer Science Engineering Student</title>
+  <desc id="desc">A dark orbital banner for Pratik Jadhav with the name, role and building for what is next message.</desc>
+  <defs>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop stop-color="#a78bfa" stop-opacity=".18"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#70a5ff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="18" fill="#09090d"/>
+  <path d="M0 74H1200M0 326H1200" stroke="#fff" stroke-opacity=".055"/>
+  <circle cx="956" cy="200" r="178" fill="url(#glow)"/>
+  <g fill="none" stroke="#a78bfa" stroke-opacity=".22">
+    <ellipse cx="956" cy="200" rx="145" ry="145"/>
+    <ellipse cx="956" cy="200" rx="118" ry="118" transform="rotate(-28 956 200)"/>
+  </g>
+  <circle cx="956" cy="200" r="72" fill="#15151c" stroke="#c4afff" stroke-opacity=".38"/>
+  <text x="956" y="219" fill="#f3f1f8" font-family="Arial,sans-serif" font-size="72" font-weight="700" text-anchor="middle" letter-spacing="-6">PJ<tspan fill="#a78bfa">.</tspan></text>
+  <circle cx="1088" cy="146" r="7" fill="#70a5ff">
+    <animate attributeName="cy" values="146;138;146" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="841" cy="254" r="5" fill="#a78bfa">
+    <animate attributeName="r" values="5;8;5" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="#a78bfa">
+    <circle cx="956" cy="55" r="2.5"/><circle cx="956" cy="345" r="2.5"/>
+  </g>
+  <text x="70" y="112" fill="#aaa7b4" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">COMPUTER SCIENCE ENGINEERING STUDENT</text>
+  <text x="66" y="205" fill="#f3f1f8" font-family="Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-3">Pratik Jadhav</text>
+  <text x="70" y="258" fill="#c5c1d0" font-family="Arial,sans-serif" font-size="27">Building for what's next.</text>
+  <path d="M70 284H314" stroke="url(#line)" stroke-width="3"/>
+  <text x="70" y="317" fill="#777481" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">WEB DEVELOPMENT / PYTHON / AI &amp; ML</text>
+  <style>@media(prefers-reduced-motion:reduce){animate{display:none}}</style>
+</svg>

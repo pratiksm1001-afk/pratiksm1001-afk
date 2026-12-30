@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="title desc">
+  <style>text{font-family:'DM Sans','Segoe UI',Arial,sans-serif!important}</style>
+  <title id="title">Movie Review Sentiment Classification project</title>
+  <desc id="desc">Two orbiting sentiment quotation marks illustrate movie review text classification.</desc>
+  <rect width="600" height="300" rx="14" fill="#111116"/>
+  <circle cx="300" cy="150" r="108" fill="none" stroke="#a78bfa" stroke-opacity=".16"/>
+  <ellipse cx="300" cy="150" rx="155" ry="72" fill="none" stroke="#70a5ff" stroke-opacity=".18" transform="rotate(-14 300 150)"/>
+  <g fill="#f3f1f8" font-family="Arial,sans-serif" font-size="82" font-weight="700" text-anchor="middle">
+    <text x="225" y="178">“</text><text x="375" y="178">”</text>
+  </g>
+  <circle cx="300" cy="150" r="118" fill="none" stroke="#a78bfa" stroke-opacity=".32" stroke-dasharray="3 10">
+    <animateTransform attributeName="transform" type="rotate" from="0 300 150" to="360 300 150" dur="20s" repeatCount="indefinite"/>
+  </circle>
+  <text x="300" y="246" fill="#9a98a6" font-family="Arial,sans-serif" font-size="16" letter-spacing="2" text-anchor="middle">TEXT / SENTIMENT / CLASSIFICATION</text>
+  <style>@media(prefers-reduced-motion:reduce){animateTransform{display:none}}</style>
+</svg>

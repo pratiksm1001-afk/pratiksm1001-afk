@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="title desc">
+  <style>text{font-family:'DM Sans','Segoe UI',Arial,sans-serif!important}</style>
+  <title id="title">Flight Ticket Price Prediction project</title>
+  <desc id="desc">An ascending flight path and prediction line illustration for the flight ticket price prediction project.</desc>
+  <rect width="600" height="300" rx="14" fill="#f4efe5"/>
+  <g stroke="#a36f25" stroke-opacity=".12"><path d="M55 240H545M55 190H545M55 140H545M55 90H545"/></g>
+  <path d="M76 224C170 210 180 166 270 176S410 96 525 82" fill="none" stroke="#a36f25" stroke-width="4">
+    <animate attributeName="stroke-dasharray" values="0 600;600 600" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <g transform="translate(460 94) rotate(-18)"><path d="M0-28L9 16L31 28L32 34L8 27L-4 43L-9 43L-7 24L-31 32L-34 27L-11 12Z" fill="#a36f25"/></g>
+  <circle cx="270" cy="176" r="7" fill="#3975bd" stroke="#f4efe5" stroke-width="3"/>
+  <text x="55" y="58" fill="#312e28" font-family="Arial,sans-serif" font-size="22" font-weight="700">FARE / FORECAST</text>
+  <text x="55" y="82" fill="#777080" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">FLIGHT PRICING PROJECT</text>
+  <style>@media(prefers-reduced-motion:reduce){animate{display:none}}</style>
+</svg>

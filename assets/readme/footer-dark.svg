@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <style>text{font-family:'DM Sans','Segoe UI',Arial,sans-serif!important}</style>
+  <title id="title">Connect with Pratik Jadhav</title>
+  <desc id="desc">Closing orbital footer inviting conversation and linking to GitHub and LinkedIn through the README text.</desc>
+  <rect width="1200" height="180" rx="14" fill="#111116"/>
+  <ellipse cx="1040" cy="90" rx="102" ry="102" fill="none" stroke="#a78bfa" stroke-opacity=".18"/>
+  <circle cx="1040" cy="90" r="42" fill="#09090d" stroke="#c4afff" stroke-opacity=".32"/>
+  <text x="1040" y="102" fill="#f3f1f8" font-family="Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-3">PJ.</text>
+  <text x="70" y="78" fill="#f3f1f8" font-family="Arial,sans-serif" font-size="36" font-weight="700">Learning by building.</text>
+  <text x="70" y="112" fill="#9a98a6" font-family="Arial,sans-serif" font-size="22">Open to ideas, collaboration and the next useful thing.</text>
+  <text x="70" y="145" fill="#777481" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">PRATIK JADHAV / BEDKIHAL, INDIA</text>
+</svg>
