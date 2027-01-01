@@ -1,113 +1,51 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
-  <img alt="Pratik Jadhav, Computer Science Engineering student, building for what's next" src="assets/readme/hero-dark.svg" width="1200">
-</picture>
+# Pratik Jadhav — Portfolio
 
-<div>
-  <a href="https://github.com/pratiksm1001-afk">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/pratik-jadhav-6814">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:pratikvk1807@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://pratiksm1001-afk.github.io/pratiksm1001-afk/">Portfolio</a>
-</div>
+A responsive personal portfolio built with HTML, CSS, and vanilla JavaScript. It introduces Pratik, highlights selected learning projects, and provides contact and social links.
 
-## Hi, I'm Pratik
+## Run locally
 
-I'm **Pratik Jadhav**, a Diploma Computer Science Engineering student at Government Polytechnic, Sadalga. I build responsive web experiences and practice Python, Java and AI/ML through practical projects. Based in Bedkihal, Karnataka, I learn by turning ideas into things I can test, improve and share.
+1. Clone or download this repository.
+2. Open a terminal in the project folder.
+3. Start a local static server:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-  <img alt="" src="assets/readme/divider-dark.svg" width="1200">
-</picture>
+   ```bash
+   python -m http.server 8000
+   ```
 
-## Featured projects
+4. Visit [http://localhost:8000](http://localhost:8000).
 
-### Personal Portfolio Website
+You can also open `index.html` directly in a browser. A local server is recommended for consistent asset loading.
 
-<a href="https://pratiksm1001-afk.github.io/pratiksm1001-afk/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-portfolio-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-portfolio-light.svg">
-    <img alt="Personal Portfolio Website — responsive HTML and CSS portfolio with an orbital PJ monogram" src="assets/readme/project-portfolio-dark.svg" width="600">
-  </picture>
-</a>
+## Folder structure
 
-A responsive home for my introduction, skills, projects and journey as a computer science student.
+```text
+.
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+├── assets/
+│   ├── IMG-20250607-WA0029.jpg
+│   ├── VOTER.jpeg
+│   ├── Pratik-Jadhav-Resume.html
+│   └── readme/
+└── sections/
+    ├── home/home.css
+    ├── about/about.css
+    ├── certificates/certificates.css
+    ├── projects/projects.css
+    └── contact/contact.css
+```
 
-**HTML · CSS · Responsive Design**
+The page content lives in `index.html`; each section's styles are kept in its matching `sections/` folder and imported by `style.css`. `script.js` provides the mobile navigation, scroll reveals, and current-year label.
 
-### Flight Ticket Price Prediction
+## Resume and certificates
 
-<a href="https://github.com/pratiksm1001-afk/flight-ticket-price-prediction1">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-flight-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-flight-light.svg">
-    <img alt="Flight Ticket Price Prediction — ascending route and fare forecast illustration" src="assets/readme/project-flight-dark.svg" width="600">
-  </picture>
-</a>
+The **Download resume** button downloads a print-ready HTML resume from `assets/Pratik-Jadhav-Resume.html`. Open it and choose **Print / save as PDF** to create a PDF copy. Certificate details are not listed until verified certificates are available.
 
-A project focused on predicting flight ticket prices.
+## Customize
 
-**Flight Pricing · Prediction**
-
-### Movie Review Sentiment Classification
-
-<a href="https://github.com/pratiksm1001-afk/movie-review-sentiment-classification">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-sentiment-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-sentiment-light.svg">
-    <img alt="Movie Review Sentiment Classification — quotation marks orbiting in an analysis field" src="assets/readme/project-sentiment-dark.svg" width="600">
-  </picture>
-</a>
-
-A project that classifies movie reviews by sentiment.
-
-**Movie Reviews · Sentiment Analysis**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-  <img alt="" src="assets/readme/divider-dark.svg" width="1200">
-</picture>
-
-## Tech stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/tech-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/tech-light.svg">
-  <img alt="Orbital skills map: HTML, CSS, Python, Java and AI and Machine Learning" src="assets/readme/tech-dark.svg" width="1200">
-</picture>
-
-**Web:** HTML, CSS  
-**Programming:** Python, Java  
-**Exploring:** AI and Machine Learning
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-  <img alt="" src="assets/readme/divider-dark.svg" width="1200">
-</picture>
-
-## Current path
-
-- **Diploma in Computer Science Engineering** — Government Polytechnic, Sadalga
-- **Location:** Sadalga, Karnataka, India
-- **Current focus:** Web development, Python, Java and AI/ML
-- **Current status:** Studying
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-  <img alt="" src="assets/readme/divider-dark.svg" width="1200">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/footer-light.svg">
-  <img alt="Learning by building — connect with Pratik Jadhav" src="assets/readme/footer-dark.svg" width="1200">
-</picture>
-
-**Email:** [pratikvk1807@gmail.com](mailto:pratikvk1807@gmail.com)  
-**GitHub:** [github.com/pratiksm1001-afk](https://github.com/pratiksm1001-afk)  
-**LinkedIn:** [linkedin.com/in/pratik-jadhav-6814](https://www.linkedin.com/in/pratik-jadhav-6814)
+- Update profile details, project descriptions, and links in `index.html`.
+- Add new certificates to the Certificates section when ready.
+- Add section-specific styles in the corresponding `sections/<section>/` folder.
+- Replace `assets/VOTER.jpeg` to use another profile photo.

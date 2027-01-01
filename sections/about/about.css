@@ -1,0 +1,27 @@
+.about-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 88px;
+}
+
+.about-copy { max-width: 590px; color: var(--muted); }
+.about-copy p { margin-bottom: 17px; font-size: 13px; }
+.about-copy .about-lead { color: #e5e5dc; font-size: 17px; line-height: 1.65; }
+
+.about-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 28px;
+  padding-top: 21px;
+  border-top: 1px solid var(--line);
+}
+
+.about-details div { display: grid; gap: 4px; }
+.detail-label { color: var(--subtle); font-size: 8px; }
+.about-details strong { color: #d9dbd1; font-size: 11px; font-weight: 500; }
+
+@media (max-width: 800px) {
+  .about-layout { grid-template-columns: 1fr; gap: 30px; }
+  .about-copy { max-width: 100%; }
+}

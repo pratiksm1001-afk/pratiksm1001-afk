@@ -2,165 +2,173 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The portfolio of Pratik Jadhav, a Computer Science Engineering student interested in web development, Python, and AI/ML.">
-  <title>Pratik Jadhav | Student &amp; Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Pratik Jadhav is a computer science student learning frontend development and building thoughtful, responsive web experiences.">
+  <title>Pratik Jadhav — Frontend Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Sticky site header and in-page navigation -->
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="navigation container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Pratik Jadhav, home">PJ<span>.</span></a>
-      <ul class="nav-links">
+      <a class="brand" href="#home" aria-label="Pratik Jadhav, home">pratik<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certificates">Certificates</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cta" href="mailto:pratikvk1807@gmail.com">Let's talk <span aria-hidden="true">↗</span></a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <!-- Introductory hero -->
-    <section class="hero container section" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT <span class="eyebrow-divider">/</span> BEDKIHAL, INDIA</p>
-        <h1>Curious mind.<br>Building for <span class="gradient-text">what's next.</span></h1>
-        <p class="hero-intro">Hi, I'm Pratik, a Computer Science Engineering student passionate about technology and programming.</p>
-        <div class="button-row">
-          <a class="button button-primary" href="#projects">View My Work <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary" href="#contact">Contact Me</a>
+  <main id="main">
+    <section class="hero section container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="availability-dot"></span> COMPUTER SCIENCE STUDENT <span class="eyebrow-divider">/</span> KARNATAKA, INDIA</p>
+        <h1 id="hero-title">Thoughtful code.<br><span class="hero-highlight">Useful experiences.</span></h1>
+        <p class="hero-intro">I'm Pratik Jadhav — an aspiring frontend developer learning to turn ideas into clear, responsive web experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="assets/Pratik-Jadhav-Resume.html" download>Download resume <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="hero-note">Currently pursuing my diploma at Government Polytechnic, Sadalga.</p>
+        <p class="hero-caption">Diploma in Computer Science Engineering · Government Polytechnic, Sadalga</p>
       </div>
-      <div class="hero-art" aria-label="Profile image placeholder for Pratik Jadhav">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="profile-placeholder">
-          <img class="profile-photo" src="assets/IMG-20250607-WA0029.jpg" alt="Portrait of Pratik Jadhav">
+      <div class="hero-portrait reveal" aria-label="Portrait of Pratik Jadhav">
+        <div class="portrait-frame">
+          <img src="assets/VOTER.jpeg" alt="Pratik Jadhav" fetchpriority="high">
+          <span class="portrait-caption"><span></span> Building my next idea</span>
         </div>
-        <div class="floating-tag"><span class="tag-sparkle">✳</span> Learning by building</div>
-        <span class="art-star star-one" aria-hidden="true">✦</span>
-        <span class="art-star star-two" aria-hidden="true">✧</span>
+        <span class="portrait-index" aria-hidden="true">PJ / 01</span>
       </div>
-      <a class="scroll-cue" href="#about"><span aria-hidden="true">↓</span> SCROLL TO EXPLORE</a>
+      <a class="hero-scroll" href="#about"><span aria-hidden="true">↓</span> SCROLL TO EXPLORE</a>
     </section>
 
-    <!-- Background, interests, and goals -->
-    <section class="section section-border" id="about">
+    <section class="section section-border" id="about" aria-labelledby="about-title">
       <div class="container about-layout">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
-          <h2>Making sense<br>of <span class="gradient-text">what's possible.</span></h2>
+          <h2 id="about-title">Curiosity is<br>part of the <span class="accent-text">process.</span></h2>
         </div>
-        <div class="about-copy">
-          <p class="lead">I'm Pratik, a Diploma Computer Science Engineering student at Government Polytechnic, Sadalga.</p>
-          <p>I enjoy exploring how technology can solve real problems. From crafting responsive websites to writing Python programs, I like learning by turning ideas into practical projects.</p>
-          <p>I'm especially interested in web development, Python, and artificial intelligence and machine learning. My goal is to keep growing as a developer, build useful things, and contribute to technology that makes a difference.</p>
-          <div class="about-facts">
-            <div><span class="fact-label">BASED IN</span><strong>Bedkihal, Karnataka</strong></div>
-            <div><span class="fact-label">FOCUSED ON</span><strong>Learning &amp; building</strong></div>
+        <div class="about-copy reveal">
+          <p class="about-lead">I’m a Diploma Computer Science Engineering student at Government Polytechnic, Sadalga, interested in how useful software gets made.</p>
+          <p>I learn by building: shaping responsive pages with HTML and CSS, practicing programming with Python and Java, and exploring artificial intelligence and machine learning. I care about making interfaces feel considered, easy to use, and dependable on different screens.</p>
+          <p>I’m early in my professional journey and focused on growing through hands-on projects, feedback, and steady practice.</p>
+          <div class="about-details">
+            <div><span class="detail-label">BASED IN</span><strong>Bedkihal, Karnataka</strong></div>
+            <div><span class="detail-label">CURRENTLY</span><strong>Studying &amp; building</strong></div>
+            <div><span class="detail-label">LEARNING</span><strong>Frontend · Python · AI/ML</strong></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Skills overview -->
-    <section class="section section-border" id="skills">
+    <section class="section section-border" id="certificates" aria-labelledby="certificates-title">
       <div class="container">
-        <div class="section-topline">
+        <div class="section-topline reveal">
           <div class="section-heading">
-            <p class="eyebrow">02 / MY TOOLKIT</p>
-            <h2>Skills I'm <span class="gradient-text">growing.</span></h2>
+            <p class="eyebrow">02 / LEARNING MILESTONES</p>
+            <h2 id="certificates-title">Certificates &amp; <span class="accent-text">learning.</span></h2>
           </div>
-          <p class="section-aside">A mix of foundations and subjects<br>I'm excited to explore further.</p>
+          <p class="section-aside">A work in progress, just like me.</p>
         </div>
-        <div class="skills-grid">
-          <article class="skill-card"><span class="skill-number">01</span><span class="skill-icon icon-purple" aria-hidden="true">&lt;/&gt;</span><h3>HTML</h3><p>Semantic structure for the web</p></article>
-          <article class="skill-card"><span class="skill-number">02</span><span class="skill-icon icon-blue" aria-hidden="true">#</span><h3>CSS</h3><p>Styling, layouts &amp; responsive design</p></article>
-          <article class="skill-card"><span class="skill-number">03</span><span class="skill-icon icon-yellow" aria-hidden="true">Py</span><h3>Python</h3><p>Programming and problem-solving</p></article>
-          <article class="skill-card"><span class="skill-number">04</span><span class="skill-icon icon-pink" aria-hidden="true">J</span><h3>Java</h3><p>Learning object-oriented programming</p></article>
-          <article class="skill-card"><span class="skill-number">05</span><span class="skill-icon icon-teal" aria-hidden="true">✳</span><h3>AI &amp; Machine Learning</h3><p>An exciting area I'm exploring</p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Selected projects -->
-    <section class="section section-border" id="projects">
-      <div class="container">
-        <div class="section-topline">
-          <div class="section-heading">
-            <p class="eyebrow">03 / THINGS I'M MAKING</p>
-            <h2>Selected <span class="gradient-text">projects.</span></h2>
-          </div>
-          <p class="section-aside">Small steps, real practice.<br>More projects coming soon.</p>
-        </div>
-        <div class="projects-list">
-          <article class="project-card">
-            <div class="project-visual visual-portfolio"><span class="visual-window"><i></i><i></i><i></i><b>PJ<span>.</span></b><small>PERSONAL PORTFOLIO</small></span><span class="visual-index">PROJECT 01</span></div>
-            <div class="project-info"><p class="project-type">WEB DEVELOPMENT</p><h3>Personal Portfolio Website</h3><p>A responsive home for my introduction, skills, projects, and journey as a computer science student.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Responsive Design</span></div></div>
-            <span class="project-arrow" aria-hidden="true">↗</span>
-          </article>
-          <article class="project-card">
-            <div class="project-visual visual-python"><span class="code-mark" aria-hidden="true">✈</span><span class="visual-index">PROJECT 02</span><span class="code-line line-one"></span><span class="code-line line-two"></span><span class="code-line line-three"></span></div>
-            <div class="project-info"><p class="project-type">PREDICTION PROJECT</p><h3>Flight Ticket Price Prediction</h3><p>A project focused on predicting flight ticket prices. Visit the repository for its code and details.</p><div class="tag-list"><span>Flight Pricing</span><span>Prediction</span></div><a class="project-link" href="https://github.com/pratiksm1001-afk/flight-ticket-price-prediction1.git" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></div>
-            <span class="project-arrow" aria-hidden="true">↗</span>
-          </article>
-          <article class="project-card">
-            <div class="project-visual visual-python"><span class="code-mark" aria-hidden="true">“ ”</span><span class="visual-index">PROJECT 03</span><span class="code-line line-one"></span><span class="code-line line-two"></span><span class="code-line line-three"></span></div>
-            <div class="project-info"><p class="project-type">TEXT CLASSIFICATION</p><h3>Movie Review Sentiment Classification</h3><p>A project that classifies movie reviews by sentiment. Visit the repository for its code and details.</p><div class="tag-list"><span>Movie Reviews</span><span>Sentiment Analysis</span></div><a class="project-link" href="https://github.com/pratiksm1001-afk/movie-review-sentiment-classification.git" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></div>
-            <span class="project-arrow" aria-hidden="true">↗</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education timeline -->
-    <section class="section section-border" id="education">
-      <div class="container education-layout">
-        <div class="section-heading">
-          <p class="eyebrow">04 / THE LEARNING PATH</p>
-          <h2>Education &amp;<br><span class="gradient-text">direction.</span></h2>
-        </div>
-        <article class="education-card">
-          <span class="education-mark" aria-hidden="true">GP</span>
+        <div class="certificate-panel reveal">
+          <span class="certificate-mark" aria-hidden="true">✳</span>
           <div>
-            <p class="project-type">DIPLOMA PROGRAM</p>
-            <h3>Diploma in Computer Science Engineering</h3>
-            <p class="school-name">Government Polytechnic, Sadalga</p>
-            <p class="education-location">Sadalga, Karnataka, India</p>
+            <h3>More credentials are on the way.</h3>
+            <p>I’m currently building my skills through coursework and hands-on projects. I’ll share verified certificates here as I earn them.</p>
           </div>
-          <span class="education-status"><i></i> CURRENTLY STUDYING</span>
-        </article>
+          <span class="certificate-status">IN PROGRESS</span>
+        </div>
       </div>
     </section>
 
-    <!-- Contact links and simple HTML form -->
-    <section class="section section-border contact-section" id="contact">
+    <section class="section section-border" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-topline reveal">
+          <div class="section-heading">
+            <p class="eyebrow">03 / SELECTED WORK</p>
+            <h2 id="projects-title">Made to <span class="accent-text">learn by doing.</span></h2>
+          </div>
+          <p class="section-aside">A few projects from my learning journey.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured reveal">
+            <div class="project-art project-art-portfolio" aria-hidden="true">
+              <span class="project-art-label">PJ / PORTFOLIO</span>
+              <div class="browser-card"><span class="browser-dots">● ● ●</span><span class="browser-title">Thoughtful code.<br><b>Useful experiences.</b></span><span class="browser-lines"></span></div>
+              <span class="project-number">01</span>
+            </div>
+            <div class="project-info">
+              <p class="project-category">WEB DESIGN · FRONTEND</p>
+              <h3>Personal Portfolio</h3>
+              <p>A responsive portfolio for introducing my background, sharing projects, and making it easy to get in touch.</p>
+              <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <a class="project-link" href="https://github.com/pratiksm1001-afk/pratiksm1001-afk" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art project-art-flight" aria-hidden="true">
+              <span class="project-art-label">DATA / PREDICTION</span>
+              <span class="flight-route">✈</span>
+              <span class="flight-line"></span>
+              <span class="project-number">02</span>
+            </div>
+            <div class="project-info">
+              <p class="project-category">PREDICTION PROJECT</p>
+              <h3>Flight Ticket Price Prediction</h3>
+              <p>A learning project exploring how flight ticket prices can be predicted from data.</p>
+              <div class="tag-list"><span>Python</span><span>Prediction</span></div>
+              <a class="project-link" href="https://github.com/pratiksm1001-afk/flight-ticket-price-prediction1" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art project-art-sentiment" aria-hidden="true">
+              <span class="project-art-label">LANGUAGE / ANALYSIS</span>
+              <span class="quote-mark">“</span>
+              <span class="sentiment-word">words &amp; meaning</span>
+              <span class="project-number">03</span>
+            </div>
+            <div class="project-info">
+              <p class="project-category">TEXT CLASSIFICATION</p>
+              <h3>Movie Review Sentiment</h3>
+              <p>A project that explores classifying movie reviews by sentiment.</p>
+              <div class="tag-list"><span>Python</span><span>Text analysis</span></div>
+              <a class="project-link" href="https://github.com/pratiksm1001-afk/movie-review-sentiment-classification" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border contact-section" id="contact" aria-labelledby="contact-title">
       <div class="container contact-layout">
-        <div class="contact-copy">
-          <p class="eyebrow">05 / GET IN TOUCH</p>
-          <h2>Have an idea?<br>Let's <span class="gradient-text">connect.</span></h2>
-          <p>I'm always happy to connect, learn from others, and talk about technology. Drop me a message.</p>
+        <div class="contact-copy reveal">
+          <p class="eyebrow">04 / SAY HELLO</p>
+          <h2 id="contact-title">Good things<br>start with a <span class="accent-text">hello.</span></h2>
+          <p>Want to talk about a project, share an idea, or connect? I’d love to hear from you.</p>
           <a class="email-link" href="mailto:pratikvk1807@gmail.com">pratikvk1807@gmail.com <span aria-hidden="true">↗</span></a>
           <div class="social-links">
-            <a href="https://github.com/pratiksm1001-afk" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="https://www.linkedin.com/in/pratik-jadhav-6814" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/pratiksm1001-afk" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/pratik-jadhav-6814" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <form class="contact-form" action="mailto:pratikvk1807@gmail.com" method="post" enctype="text/plain">
+        <form class="contact-form reveal" action="mailto:pratikvk1807@gmail.com" method="post" enctype="text/plain">
           <label for="name">Your name</label>
-          <input id="name" name="name" type="text" placeholder="How should I address you?" required>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required>
           <label for="email">Your email</label>
-          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
           <label for="message">Your message</label>
-          <textarea id="message" name="message" rows="4" placeholder="Tell me what's on your mind..." required></textarea>
-          <button class="button button-primary form-submit" type="submit">Send a message <span aria-hidden="true">↗</span></button>
+          <textarea id="message" name="message" rows="4" placeholder="What would you like to talk about?" required></textarea>
+          <button class="button button-primary form-submit" type="submit">Open email app <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Your message is sent through your own email app.</p>
         </form>
       </div>
     </section>
@@ -168,10 +176,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand" href="#home">PJ<span>.</span></a>
-      <p>Designed &amp; built with curiosity by Pratik Jadhav.</p>
-      <a class="back-to-top" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
+      <a class="brand" href="#home" aria-label="Back to top">pratik<span>.</span></a>
+      <p>Designed and built with care by Pratik Jadhav.</p>
+      <span class="copyright">© <span id="current-year"></span></span>
     </div>
   </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
